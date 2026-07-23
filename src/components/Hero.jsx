@@ -81,7 +81,7 @@ function Hero() {
       </div>
       
       <div className="hero-photo">
-        <img src="/profile.png" alt="Aman Kumar Tripathi" />
+        <img src={`${import.meta.env.BASE_URL}profile.png`} alt="Aman Kumar Tripathi" />
       </div>
     </section>
   )

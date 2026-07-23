@@ -35,7 +35,7 @@ function Navbar({ theme, onToggleTheme }) {
         ))}
 
         <li className="nav-resume-mobile">
-          <a href="/resume.pdf" target="_blank" rel="noopener noreferrer" className="mobile-resume-btn" onClick={close}>
+          <a href={`${import.meta.env.BASE_URL}resume.pdf`} target="_blank" rel="noopener noreferrer" className="mobile-resume-btn" onClick={close}>
             ↓ Download Resume
           </a>
         </li>
@@ -49,7 +49,7 @@ function Navbar({ theme, onToggleTheme }) {
           <span className="toggle-label">{theme === 'dark' ? '🌙' : '☀️'}</span>
         </button>
 
-        <a className="nav-cta" href="/resume.pdf" target="_blank" rel="noopener noreferrer">
+        <a className="nav-cta" href={`${import.meta.env.BASE_URL}resume.pdf`} target="_blank" rel="noopener noreferrer">
           Resume ↓
         </a>
       </div>
