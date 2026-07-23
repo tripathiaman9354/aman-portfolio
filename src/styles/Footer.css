@@ -1,0 +1,30 @@
+.footer {
+  border-top: 1px solid var(--border);
+  padding: 2rem;
+  text-align: center;
+  color: var(--text-muted);
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.footer a {
+  color: var(--neon);
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+.footer a:hover {
+  opacity: 0.7;
+}
+
+.footer-sub {
+  margin-top: 0.4rem;
+  color: var(--text-muted);
+  opacity: 0.6;
+}
+
+@media (max-width: 480px) {
+  .footer { padding: 1.5rem 1rem; font-size: 0.72rem; }
+}
