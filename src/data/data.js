@@ -6,9 +6,10 @@ export const PROJECTS = [
     status: 'completed',
     desc: 'Full-stack library platform with User, Librarian & Admin dashboards. Features ISBN-based book search via external APIs, JWT auth, book rental, cart, wishlist, and return management.',
     stack: ['Java', 'Spring Boot', 'React.js', 'PostgreSQL', 'JWT', 'Tailwind CSS'],
-    github: 'https://github.com/tripathiaman9354',
+    github: null,  
     live: null,
-    screenshots: ['1.png', '2.png', '3.png','4.png', '5.png', '6.png'], 
+    internal: true,
+    screenshots: ['HomePage2.png', 'User_Page.png', 'User_Page_allFeatures.png','Librarian_Page.png', 'Librarian_Page_allFeatures.png', 'AdminPage.png'], 
     youtube: null,
   },
   {
@@ -27,7 +28,6 @@ export const PROJECTS = [
   {
     id: '03',
     icon: '🛍️',
-    title: 'Lava Software Sharing Portal',
     title: 'Vesta — Clothing E-Commerce Website',
     status: 'completed',
     desc: 'A modern, fully responsive clothing e-commerce platform built with React.js. Features product browsing with multi-filter support, shopping cart & checkout flow, order tracking, and a dedicated admin dashboard for managing products, orders, and users.',
